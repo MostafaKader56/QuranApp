@@ -16,3 +16,4 @@ ktlint.jar
 AGENTS.md
 TEMPLATE_SPEC.md
 /docs-local
+/gradle/gradle-daemon-jvm.properties

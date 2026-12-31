@@ -29,7 +29,7 @@
     <string name="prophetZakariyya">Zakariyya</string>
     <string name="strTitleAppVersion">App version</string>
     <string name="strMsgShareApp" formatted="false">QuranApp is a free and open-source app to read and explore the Noble Qur'an with translations. This app has a nice and clean interface with features like tafsir, recitation, reminder and many more. \n\nDOWNLOAD NOW:\n%1$s</string>
-    <string name="strTitleDownloadSunnahApp">Download SunnahApp</string>
+    <string name="strTitleDownloadSunnahApp">Download AzkarApp</string>
     <string name="strLabelClose">Close</string>
     <string name="clear">Clear</string>
     <string name="strLabelGotIt">Got it</string>

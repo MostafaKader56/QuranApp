@@ -29,7 +29,7 @@
     <string name="prophetZakariyya">Zakariyya</string>
     <string name="strTitleAppVersion">Toleo la programu</string>
     <string name="strMsgShareApp" formatted="false">QuranApp ni programu ya bure na huria ya kusoma na kuchunguza Qur'ani Tukufu pamoja na tafsiri. Programu hii ina muundo mzuri na safi wenye vipengele kama tafsiri, kisomo, ukumbusho na vingine vingi.\n\nPAKUA SASA:\n%1$s</string>
-    <string name="strTitleDownloadSunnahApp">Pakua SunnahApp</string>
+    <string name="strTitleDownloadSunnahApp">Pakua AzkarApp</string>
     <string name="strLabelClose">Funga</string>
     <string name="clear">Futa</string>
     <string name="strLabelGotIt">Nimeelewa</string>

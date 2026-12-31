@@ -2,7 +2,7 @@
 <resources>
     <string name="strTitleAppVersion">Wersja aplikacji</string>
     <string name="strMsgShareApp" formatted="false">QuranApp to bezpłatna aplikacja o otwartym kodzie źródłowym, która umożliwia czytanie i poznawanie Szlachetnego Koranu wraz z tłumaczeniami. Ma estetyczny i przejrzysty interfejs oraz oferuje wiele funkcji, takich jak tafsir, recytacja i przypomnienia. \n\nPOBIERZ TERAZ:\n%1$s</string>
-    <string name="strTitleDownloadSunnahApp">Pobierz SunnahApp</string>
+    <string name="strTitleDownloadSunnahApp">Pobierz AzkarApp</string>
     <string name="strLabelClose">Zamknij</string>
     <string name="clear">Wyczyść</string>
     <string name="strLabelGotIt">Rozumiem</string>

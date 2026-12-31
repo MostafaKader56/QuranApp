@@ -29,7 +29,7 @@
     <string name="prophetZakariyya">Zakariyo</string>
     <string name="strTitleAppVersion">Ilova versiyasi</string>
     <string name="strMsgShareApp" formatted="false">QuranApp — bu tarjimalar yordamida Qur’oni Karimni o‘qish va o‘rganish uchun mo‘ljallangan bepul va ochiq kodli ilova. Ushbu ilova tafsir, qiroat, eslatma va boshqa ko‘plab imkoniyatlarga ega chiroyli hamda toza interfeysga ega.\n\nHOZIR YUKLAB OLING:\n%1$s</string>
-    <string name="strTitleDownloadSunnahApp">SunnahApp ilovasini yuklab olish</string>
+    <string name="strTitleDownloadSunnahApp">AzkarApp ilovasini yuklab olish</string>
     <string name="strLabelClose">Yopish</string>
     <string name="clear">Tozalash</string>
     <string name="strLabelGotIt">Tushunarli</string>

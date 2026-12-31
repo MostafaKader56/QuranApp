@@ -395,7 +395,7 @@
     <string name="strMsgReciterDownloadHint">آف لائن ٻڌڻ ۽ بهتر پلي بڪ لاءِ تلاوت آڊيو ڊائون لوڊ ڪريو.</string>
     <string name="strMsgSearchHistoryDeleteAll">سڄي ڳولا جي تاريخ ختم ڪئي ويندي.</string>
     <string name="strTitleDeleteTafsir">تفسير ڊليٽ ڪريو؟</string>
-    <string name="strTitleDownloadSunnahApp">SunnahApp ڊائون لوڊ ڪريو</string>
+    <string name="strTitleDownloadSunnahApp">AzkarApp ڊائون لوڊ ڪريو</string>
     <string name="strTitleMajorSins">قرآن ۾ وڏا گناهه</string>
     <string name="strTitleReaderHizb">حزب</string>
     <string name="tafsirForVerse" formatted="false">آيت %1$d:%2$d لاءِ تفسير</string>

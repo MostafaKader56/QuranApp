@@ -168,7 +168,7 @@ private fun getItems(onDonate: () -> Unit): List<IndexMenuItemGroup> {
                     Res.string.strTitleDownloadSunnahApp,
                     iconTint = colorScheme.primary,
                     onClick = {
-                        Platform.links.openStore("com.alfaazplus.sunnah")
+                        Platform.links.openStore("com.technoship.azkar")
                     }
                 ),
                 IndexMenuItem(
